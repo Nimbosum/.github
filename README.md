@@ -1,4 +1,4 @@
-# ![Nimbosum](src/lib/assets/logo.svg)
+# ![Nimbosum](logo.svg)
 
 ## Introduction: Concept for a next-generation cloud solution
 The end goal of the Nimbosum project is to create an ecosystem with an Apple level of polish, but that's completely free, decentralized, and gives you full control of your data.
