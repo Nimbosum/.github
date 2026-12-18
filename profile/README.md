@@ -57,7 +57,13 @@ Apps will have a polished, consistent interface across all platforms. Various cu
 Use of AI to generate any code or other assets is kept to a minimum. (For example, AI was not used at all in the creation of the README for this project, including the logo.) Anything AI-generated is reviewed thoroughly before use. **Fully AI-generated pull requests will not be accepted under any circumstances.**
 
 ## Potential tech stack
-The use of [Kotlin Multiplatform](https://kotlinlang.org/multiplatform) would enable easy development of native apps for every platform.
+Subject to change.
+- [SvelteKit](https://svelte.dev/): A modern full-stack web framework that supports features like SSR (server-side rendering), enabling elegant development of snappy apps.
+- [Postgres](https://www.postgresql.org/): A battle-tested database solution.
+- [Drizzle](https://orm.drizzle.team/): Handles the connection between the database and SvelteKit.
+- [Tailwind](https://tailwindcss.com/): Makes writing CSS a breeze (no pun intended).
+- [Biome](https://biomejs.dev/): Fast code formatter and linter.
+- [Better Auth](https://better-auth.com/): Handles authentication without reinventing anything.
 
 ## Planned apps
 
