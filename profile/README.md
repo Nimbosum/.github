@@ -58,11 +58,11 @@ Use of AI to generate any code or other assets is kept to a minimum. (For exampl
 
 ## Potential tech stack
 Subject to change.
+- [Bun](https://bun.sh): Fast, modern JavaScript runtime. Also handles linting and formatting.
 - [SvelteKit](https://svelte.dev/): A modern full-stack web framework that supports features like SSR (server-side rendering), enabling elegant development of snappy apps.
-- [Postgres](https://www.postgresql.org/): A battle-tested database solution.
+- [SQLite](https://sqlite.org/index.html): A lightweight database solution.
 - [Drizzle](https://orm.drizzle.team/): Handles the connection between the database and SvelteKit.
 - [Tailwind](https://tailwindcss.com/): Makes writing CSS a breeze (no pun intended).
-- [Biome](https://biomejs.dev/): Fast code formatter and linter.
 - [Better Auth](https://better-auth.com/): Handles authentication without reinventing anything.
 
 ## Planned apps
